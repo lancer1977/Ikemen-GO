@@ -99,3 +99,7 @@ See the bundled license files for more details.
 This program statically links FFmpeg (LGPL v2.1).
 
 The exact corresponding source for the FFmpeg build is provided on the [release page](https://github.com/ikemen-engine/Ikemen-GO/releases/latest) as Source-code-FFmpeg.tar.gz. You may rebuild this application against a modified FFmpeg.
+
+## Issues
+
+Issues for this repository are tracked in Jira, in the [RETRO project](https://polyhydra.atlassian.net/browse/RETRO), under the label `gh-ikemen-go`. GitHub Issues here are no longer used for new work, and the open ones were moved to Jira on 2026-12-11.
